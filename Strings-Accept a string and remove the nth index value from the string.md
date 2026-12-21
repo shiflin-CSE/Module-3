@@ -29,9 +29,8 @@ s = input("Enter a string: ")
 print(remove(s))
 '''
 ## Output
-Enter a string: hello
-Enter the index to remove: 1
-hllo
+<img width="401" height="112" alt="Screenshot 2026-12-21 225258" src="https://github.com/user-attachments/assets/34633c7e-11f7-4e7d-82ef-8aa996d7e035" />
+
 ## Result
 
 Thus, the Python program to remove the character at a given index from a string using a function was executed successfully.
